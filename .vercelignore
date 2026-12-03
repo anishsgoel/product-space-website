@@ -1,4 +1,5 @@
-node_modules
-.vercel
-.git
-steering
+# Only the built artifact and the header config are uploaded.
+# Everything else (sources, internal docs, tooling) stays off the deployment.
+/*
+!/dist
+!/vercel.json
